@@ -79,7 +79,7 @@ export interface CourseDetailsModule {
   videos: CourseDetailsVideo[];
   access: {
     status: 'GRANTED' | 'LOCKED';
-    source: 'MODULE_PURCHASE' | 'COURSE_PURCHASE' | 'BUNDLE_PURCHASE' | 'PLATFORM_ACCESS' | 'SUBSCRIPTION' | null;
+    source: 'MODULE_PURCHASE' | 'COURSE_PURCHASE' | 'BUNDLE_PURCHASE' | 'PLATFORM_ACCESS' | null;
     expiresAt: string | null;
   };
   purchase: {
@@ -120,7 +120,7 @@ export interface CourseDetailsResponse {
   instructor: CourseDetailsInstructor;
   fullPlatformAccess: {
     status: 'ACTIVE' | 'NONE';
-    source: 'PLATFORM_ACCESS' | 'SUBSCRIPTION' | null;
+    source: 'PLATFORM_ACCESS' | null;
     expiresAt: string | null;
   };
   fullPlatformPurchase: {

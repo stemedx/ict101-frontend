@@ -17,7 +17,7 @@ interface PricingPlan {
 interface PricingContent {
   header: { title: string; subtitle: string };
   individualCourses: PricingPlan;
-  monthlySubscription: PricingPlan;
+  fullPlatformAccess: PricingPlan;
 }
 
 export default function Pricing() {
@@ -37,7 +37,7 @@ export default function Pricing() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
-          {[CONTENT.individualCourses, CONTENT.monthlySubscription].map((plan, planIndex) => (
+          {[CONTENT.individualCourses, CONTENT.fullPlatformAccess].map((plan, planIndex) => (
             <div
               key={planIndex}
               className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-6 sm:p-8 hover:scale-105 transition-all duration-300 shadow-xl"

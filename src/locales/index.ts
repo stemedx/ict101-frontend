@@ -21,6 +21,14 @@ import { coursesContent as enCoursesContent } from './en/courses';
 import { coursesContent as siCoursesContent } from './si/courses';
 import { learnContent as enLearnContent } from './en/learn';
 import { learnContent as siLearnContent } from './si/learn';
+import { legalContent as enLegalContent } from './en/legal';
+import { legalContent as siLegalContent } from './si/legal';
+import { privacyPolicyContent as enPrivacyPolicyContent } from './en/privacypolicy';
+import { privacyPolicyContent as siPrivacyPolicyContent } from './si/privacypolicy';
+import { termsOfServiceContent as enTermsOfServiceContent } from './en/termsofservice';
+import { termsOfServiceContent as siTermsOfServiceContent } from './si/termsofservice';
+import { dataDeletionContent as enDataDeletionContent } from './en/datadeletion';
+import { dataDeletionContent as siDataDeletionContent } from './si/datadeletion';
 
 export const translations = {
   en: {
@@ -35,6 +43,10 @@ export const translations = {
     pricing: enPricingContent,
     courses: enCoursesContent,
     learn: enLearnContent,
+    legal: enLegalContent,
+    privacypolicy: enPrivacyPolicyContent,
+    termsofservice: enTermsOfServiceContent,
+    datadeletion: enDataDeletionContent,
   },
   si: {
     reachus: siReachusContent,
@@ -48,6 +60,10 @@ export const translations = {
     pricing: siPricingContent,
     courses: siCoursesContent,
     learn: siLearnContent,
+    legal: siLegalContent,
+    privacypolicy: siPrivacyPolicyContent,
+    termsofservice: siTermsOfServiceContent,
+    datadeletion: siDataDeletionContent,
   }
 };
 

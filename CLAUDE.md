@@ -172,6 +172,7 @@ These routes are accessible to both authenticated and unauthenticated users:
 - `/register` - User registration page  
 - `/pricing` - Pricing information (same view for all users)
 - `/reachus` - Contact/reach us page (same view for all users)
+- `/privacy-policy`, `/terms-of-service`, `/data-deletion` - Legal pages (same view for all users)
 - `/courses` - Course catalog (generic view for unauth, personalized for auth users)
 - `/tutorials` - Tutorial listing (generic view for unauth, personalized for auth users)
 - `/error` - Error pages

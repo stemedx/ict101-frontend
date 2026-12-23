@@ -75,10 +75,10 @@ export function Footer() {
                 Terms of Service
               </Link>
               <Link
-                href="/cookie-policy"
+                href="/data-deletion"
                 className="block text-white/80 hover:text-white transition-colors text-sm"
               >
-                Cookie Policy
+                Data Deletion
               </Link>
             </div>
           </div>

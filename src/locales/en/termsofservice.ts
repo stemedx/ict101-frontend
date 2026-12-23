@@ -36,8 +36,14 @@ export const termsOfServiceContent = {
       id: "refunds",
       title: "Payment problems and refunds",
       paragraphs: [
-        "If you were charged twice, paid by mistake, or paid and cannot open your lessons, contact us as soon as you can. We will check the payment and put it right, by opening your access or refunding you. Nothing in these terms takes away your rights under consumer protection law.",
+        "Contact us as soon as you can if something goes wrong with a payment.",
       ],
+      items: [
+        "Charged twice: if you paid twice for the same thing, we will refund the extra payment.",
+        "Lessons do not open: we will first check your payment and the problem. If we confirm it, we will open your access or refund you.",
+        "Paid by mistake: we do not promise a refund, for example if you chose the wrong module. Please check what you are buying before you pay.",
+      ],
+      closing: "Nothing in these terms takes away your rights under consumer protection law.",
     },
     {
       id: "fair-use",

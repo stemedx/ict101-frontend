@@ -24,7 +24,7 @@ export const BRAND = {
   supportEmail: "support@ict101.com",
 
   /** Email for privacy and data deletion requests, shown on the legal pages. Hidden while empty. */
-  privacyEmail: "",
+  privacyEmail: "mahendra.bandara429@gmail.com",
 
   /** Canonical website URL (no trailing slash) */
   website: "https://ict101.accivion.com",

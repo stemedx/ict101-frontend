@@ -12,7 +12,7 @@ export interface CreateOrderResponse {
 
 export interface CreateBankPaymentOrderRequest {
   product_id: string;
-  transfer_type: 'one-time' | 'subscription' | 'platform-access';
+  transfer_type: 'one-time' | 'platform-access';
 }
 
 export interface CreateBankPaymentOrderResponse {

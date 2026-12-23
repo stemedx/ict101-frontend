@@ -39,8 +39,6 @@ interface Module {
 interface ModulesResponse {
   has_full_access: boolean;
   full_access_expires_at: string | null;
-  has_active_subscription: boolean;
-  subscription_expires_at: string | null;
   modules: Module[];
 }
 

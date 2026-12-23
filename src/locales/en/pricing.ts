@@ -15,14 +15,14 @@ export const pricingContent = {
     ],
     button: "Browse Courses",
   },
-  monthlySubscription: {
+  fullPlatformAccess: {
     icon: "🚀",
-    title: "Monthly Subscription",
-    description: "Unlimited learning, billed monthly.",
+    title: "Full Platform Access",
+    description: "One month of unlimited learning.",
     price: "Rs 3500",
-    priceNote: "Billed monthly",
+    priceNote: "One-time payment for one month",
     features: [
-      "Access to all available course video content (tutorial video contents not included) on monthly basis",
+      "Access to all available course video content (tutorial video contents not included) for one month",
       "Instructor support",
     ],
     button: "Browse Courses",

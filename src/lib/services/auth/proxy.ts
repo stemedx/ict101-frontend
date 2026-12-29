@@ -53,6 +53,8 @@ export async function updateSession(request: NextRequest) {
     '/terms-of-service',
     '/data-deletion',
     '/courses',
+    // Course list the public /courses page loads; the backend still requires a token for course details
+    '/api/proxy/v1/course-units',
     '/tutorials',
     '/error',
   ];

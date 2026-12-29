@@ -12,9 +12,10 @@ export const config = {
      * - _next/static (static files)
      * - _next/image (image optimization files)
      * - favicon.ico (favicon file)
+     * - robots.txt, sitemap.xml (read by search engines, which never sign in)
      * - Public routes that don't need auth checking
      * - Static assets (images, fonts, etc.)
      */
-    "/((?!_next/static|_next/image|pricing|reachus|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|woff|woff2|ttf|otf)$).*)",
+    "/((?!_next/static|_next/image|pricing|reachus|favicon.ico|robots.txt|sitemap.xml|.*\\.(?:svg|png|jpg|jpeg|gif|webp|woff|woff2|ttf|otf)$).*)",
   ],
 };

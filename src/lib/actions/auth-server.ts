@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/services/auth/server";
+import { BRAND } from "@/lib/constants/brand";
 
 export async function logout() {
   const supabase = await createClient();
@@ -26,7 +27,7 @@ export async function sendPasswordResetEmail(
   const supabase = await createClient();
 
   const { error } = await supabase.auth.resetPasswordForEmail(email, {
-    redirectTo: `${process.env.NEXT_PUBLIC_SITE_URL}/confirm?next=/reset-password`,
+    redirectTo: `${process.env.NEXT_PUBLIC_SITE_URL || BRAND.website}/confirm?next=/reset-password`,
   });
 
   if (error) {

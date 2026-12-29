@@ -111,7 +111,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
         </div>
 
         {/* Bottom: URL */}
-        <div style={{ fontSize: 20, color: "#6b7280" }}>ict101.accivion.com</div>
+        <div style={{ fontSize: 20, color: "#6b7280" }}>ict101.lk</div>
       </div>
     ),
     { ...size }

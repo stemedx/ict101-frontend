@@ -27,7 +27,7 @@ export const BRAND = {
   privacyEmail: "mahendra.bandara429@gmail.com",
 
   /** Canonical website URL (no trailing slash) */
-  website: "https://ict101.accivion.com",
+  website: "https://www.ict101.lk",
 
   /** Social-media handle slugs – used to build full URLs in locale files */
   social: {

@@ -92,7 +92,7 @@ export default function Image() {
             color: "#6b7280",
           }}
         >
-          ict101.accivion.com
+          ict101.lk
         </div>
       </div>
     ),
